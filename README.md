@@ -2,7 +2,7 @@
 
 ## 🚀 About Me
 
-- 🔭 I’m currently working on **Stosufy** and **[stamer-d.de](https://stamer-d.de/)**
+- 🔭 I’m currently working on **[stamer-d.de](https://stamer-d.de/)**
 
 ---
 
